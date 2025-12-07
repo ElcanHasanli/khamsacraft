@@ -4,10 +4,10 @@ import Header from './components/Header'
 import Footer from './components/Footer'
 import ScrollToTop from './components/ScrollToTop'
 import ScrollToTopButton from './components/ScrollToTopButton'
-import CustomCursor from './components/CustomCursor'
 import PageLoader from './components/PageLoader'
 import PageTransition from './components/PageTransition'
 import { ToastProvider } from './components/Toast'
+import Snow from './components/Snow'
 import Home from './pages/Home'
 import About from './pages/About'
 import Services from './pages/Services'
@@ -34,7 +34,7 @@ function App() {
     <Router>
       <ToastProvider>
         <PageLoader />
-        <CustomCursor />
+        <Snow />
         <ScrollToTop />
         <div style={{ width: '100%', overflow: 'hidden', background: '#ffffff' }}>
           <Header />

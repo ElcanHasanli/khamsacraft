@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import KhamsaCraftLogo from '../images/KhamsaLogo.png'
+import snowballImage from '../images/christmas-tree.png'
 import styles from '../css/Header/Header.module.css'
 
 function Header() {
@@ -64,19 +65,22 @@ function Header() {
               className={`${styles.navLink} ${isActive('/about') ? styles.active : ''}`} 
               to="/about"
             >
-              Haqqımızda
+              <span className={styles.navLinkText}>Haqqımızda</span>
+              <img src={snowballImage} alt="" className={styles.snowballIcon} />
             </Link>
             <Link 
               className={`${styles.navLink} ${isActive('/services') ? styles.active : ''}`} 
               to="/services"
             >
-              Xidmətlərimiz
+              <span className={styles.navLinkText}>Xidmətlərimiz</span>
+              <img src={snowballImage} alt="" className={styles.snowballIcon} />
             </Link>
             <Link 
               className={`${styles.navLink} ${isActive('/contact') ? styles.active : ''}`} 
               to="/contact"
             >
-              Əlaqə
+              <span className={styles.navLinkText}>Əlaqə</span>
+              <img src={snowballImage} alt="" className={styles.snowballIcon} />
             </Link>
           </nav>
 
@@ -108,25 +112,29 @@ function Header() {
             className={`${styles.mobileNavLink} ${isActive('/') ? styles.active : ''}`} 
             to="/"
           >
-            Ana Səhifə
+            <span className={styles.mobileNavLinkText}>Ana Səhifə</span>
+            <img src={snowballImage} alt="" className={styles.mobileSnowballIcon} />
           </Link>
           <Link 
             className={`${styles.mobileNavLink} ${isActive('/about') ? styles.active : ''}`} 
             to="/about"
           >
-            Haqqımızda
+            <span className={styles.mobileNavLinkText}>Haqqımızda</span>
+            <img src={snowballImage} alt="" className={styles.mobileSnowballIcon} />
           </Link>
           <Link 
             className={`${styles.mobileNavLink} ${isActive('/services') ? styles.active : ''}`} 
             to="/services"
           >
-            Xidmətlərimiz
+            <span className={styles.mobileNavLinkText}>Xidmətlərimiz</span>
+            <img src={snowballImage} alt="" className={styles.mobileSnowballIcon} />
           </Link>
           <Link 
             className={`${styles.mobileNavLink} ${isActive('/contact') ? styles.active : ''}`} 
             to="/contact"
           >
-            Əlaqə
+            <span className={styles.mobileNavLinkText}>Əlaqə</span>
+            <img src={snowballImage} alt="" className={styles.mobileSnowballIcon} />
           </Link>
         </nav>
       </div>
