@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react'
+import snowballImage from '../images/snowball.png'
 import styles from '../css/ScrollToTopButton/ScrollToTopButton.module.css'
 
 function ScrollToTopButton() {
@@ -46,9 +47,15 @@ function ScrollToTopButton() {
             strokeWidth="2"
             strokeLinecap="round"
             strokeLinejoin="round"
+            className={styles.arrowIcon}
           >
             <polyline points="18 15 12 9 6 15"></polyline>
           </svg>
+          <img 
+            src={snowballImage} 
+            alt="" 
+            className={styles.snowballHover}
+          />
         </button>
       )}
     </>
