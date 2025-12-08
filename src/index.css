@@ -38,7 +38,7 @@ body {
   background-color: #ffffff;
   width: 100%;
   overflow-x: hidden;
-  cursor: none !important;
+  cursor: auto;
 }
 
 /* Menyu açıq olduqda scroll kilidlənməsi */
@@ -49,17 +49,7 @@ body.menu-open {
   width: 100%;
 }
 
-/* Bütün elementlərdə default cursor-u gizlət */
-* {
-  cursor: none !important;
-}
-
-/* Mobil cihazlarda normal cursor */
-@media (max-width: 1024px) {
-  * {
-    cursor: auto !important;
-  }
-}
+/* Default cursor görünür; komponent səviyyəsində fərdiləşdirin */
 
 #root {
   width: 100%;
