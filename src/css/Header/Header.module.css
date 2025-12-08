@@ -1,12 +1,15 @@
 .header{
     width: 100%;
     background: #ffffff;
-    padding: 5px 0;
+    padding: 10px 0;
     position: fixed;
     top: 0;
     left: 0;
     z-index: 1000;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    min-height: 70px;
+    display: flex;
+    align-items: center;
 }
 
 .headerContent{
@@ -19,6 +22,9 @@
     text-decoration: none;
     display: inline-block;
     z-index: 1001;
+    max-height: 70px;
+    display: flex;
+    align-items: center;
 }
 
 .navLinks{
@@ -139,9 +145,11 @@
 }
 
 .navLogoImg{
-    width: 120px;
+    width: 130px;
+    max-height: 150px;
     height: auto;
     object-fit: contain;
+    display: block;
 }
 
 /* Hamburger Button (Hidden on Desktop) */
@@ -337,7 +345,8 @@
     }
 
     .navLogoImg {
-        width: 100px;
+        width: 140px;
+        max-height: 60px;
     }
 }
 
@@ -347,7 +356,8 @@
     }
 
     .navLogoImg {
-        width: 90px;
+        width: 120px;
+        max-height: 55px;
     }
 
     .hamburgerLine {
