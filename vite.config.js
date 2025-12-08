@@ -9,10 +9,11 @@ export default defineConfig({
     port: 5173,
     strictPort: false,
     hmr: {
-      host: '192.168.100.241', // your LAN IP for WS
-      protocol: 'ws',
-      clientPort: 5173,
-      port: 5173,
+      overlay: true, // Show error overlay
+    },
+    watch: {
+      usePolling: false,
+      interval: 100,
     },
     cors: true,
   },

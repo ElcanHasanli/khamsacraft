@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import KhamsaCraftLogo from '../images/KhamsaLogo.png'
+import KhamsaCraftLogo from '../images/h.png'
 import snowballImage from '../images/christmas-tree.png'
 import styles from '../css/Header/Header.module.css'
 
